@@ -447,19 +447,19 @@ html {
 
 
     .text-90 {
-        @apply text-black/90 dark:text-white/90
+        color: color-mix(in srgb, var(--text-ink) 100%, transparent);
     }
     .text-75 {
-        @apply text-black/75 dark:text-white/75
+        color: color-mix(in srgb, var(--text-ink) 88%, transparent);
     }
     .text-50 {
-        @apply text-black/50 dark:text-white/50
+        color: color-mix(in srgb, var(--text-ink) 74%, transparent);
     }
     .text-30 {
-        @apply text-black/30 dark:text-white/30
+        color: color-mix(in srgb, var(--text-ink) 40%, transparent);
     }
     .text-25 {
-        @apply text-black/25 dark:text-white/25
+        color: color-mix(in srgb, var(--text-ink) 32%, transparent);
     }
 
     /* 下拉菜单样式 */

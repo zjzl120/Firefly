@@ -5,10 +5,10 @@
 
 /* ===== 主题相关变量 ===== */
 :root
-  --primary: oklch(0.70 0.14 var(--hue))
-  --page-bg: oklch(0.95 0.01 var(--hue))
-  --card-bg: white
-  --card-bg-transparent: unquote("rgb(255 255 255 / var(--card-transparent-opacity, 0.6))")
+  --primary: oklch(0.49 0.09 var(--hue))
+  --page-bg: oklch(0.94 0.032 var(--hue))
+  --card-bg: #fff4e3
+  --card-bg-transparent: unquote("rgb(255 244 227 / var(--card-transparent-opacity, 0.6))")
   
   --btn-content: oklch(0.55 0.12 var(--hue))
   --btn-regular-bg: oklch(0.95 0.025 var(--hue))
@@ -25,13 +25,14 @@
   --enter-btn-bg-hover: var(--btn-regular-bg-hover)
   --enter-btn-bg-active: var(--btn-regular-bg-active)
   
-  --deep-text: oklch(0.25 0.02 var(--hue))
+  --deep-text: #392722
+  --text-ink: #392722
   --title-active: oklch(0.6 0.1 var(--hue))
   
   --line-divider: rgba(0, 0, 0, 0.08)
   --line-color: rgba(0, 0, 0, 0.1)
   --meta-divider: rgba(0, 0, 0, 0.2)
-  --content-meta: rgba(0, 0, 0, 0.7)
+  --content-meta: #694c40
   
   --inline-code-bg: var(--btn-regular-bg)
   --inline-code-color: var(--btn-content)
@@ -46,7 +47,7 @@
   --link-hover: oklch(0.95 0.025 var(--hue))
   --link-active: oklch(0.90 0.05 var(--hue))
   
-  --float-panel-bg: white
+  --float-panel-bg: #fff4e3
   
   --scrollbar-bg-light: rgba(0, 0, 0, 0.4)
   --scrollbar-bg-hover-light: rgba(0, 0, 0, 0.5)
@@ -85,14 +86,15 @@
 
 /* 卡片风格跟随主题色相 */
 :root:not(.dark) body.card-follow-theme-hue
-  --card-bg: oklch(1 0.01 var(--hue))
+  --card-bg: oklch(0.97 0.025 var(--hue))
 
 /* 暗色主题变量 */
 :root.dark
-  --primary: oklch(0.75 0.14 var(--hue))
+  --text-ink: #fff1df
+  --primary: oklch(0.81 0.09 var(--hue))
   --page-bg: oklch(0.16 0.014 var(--hue))
-  --card-bg: oklch(0.23 0.015 var(--hue))
-  --card-bg-transparent: unquote("rgb(23 23 23 / var(--card-transparent-opacity, 0.6))")
+  --card-bg: oklch(0.25 0.025 var(--hue))
+  --card-bg-transparent: unquote("rgb(49 35 33 / var(--card-transparent-opacity, 0.6))")
 
   /* 导航栏玻璃高光与发丝线（暗色） */
   --navbar-glass-highlight: rgba(255, 255, 255, 0.06)
@@ -112,7 +114,7 @@
   --line-divider: rgba(255, 255, 255, 0.08)
   --line-color: rgba(255, 255, 255, 0.1)
   --meta-divider: rgba(255, 255, 255, 0.2)
-  --content-meta: rgba(255, 255, 255, 0.6)
+  --content-meta: #ddc4af
   
   --muted: oklch(0.25 0.015 var(--hue))
   --selection-bg: oklch(0.40 0.08 var(--hue))
