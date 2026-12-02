@@ -34,5 +34,17 @@
   "public:assets/images/ad/ad1.webp": "a1b8b68a8e918c8f93",
   "src:content/projects/images/firefly.avif": "b5b0b3bcb6bbe0e0df",
   "public:assets/images/sunlit-room.jpg": "f1d9c290746890776a",
-  "src:assets/images/acount.avif": "b08b9a957385af7c81"
+  "src:assets/images/acount.avif": "b08b9a957385af7c81",
+  "src:content/posts/rk3588-yolov5-rknn/run.png": "c0cfe0cbd8eaf4f2ef",
+  "src:content/posts/rk3588-yolov5-rknn/release.png": "c7d3e1d4dfedfaf8f6",
+  "src:content/posts/rk3588-yolov5-rknn/query.png": "f6f7f7f6f6f6efefef",
+  "src:content/posts/rk3588-yolov5-rknn/query-options.png": "f5f6f6f5f6f7f3f4f4",
+  "src:content/posts/rk3588-yolov5-rknn/outputs-get.png": "c8d4e2d4e0eef8f6f3",
+  "src:content/posts/rk3588-yolov5-rknn/outputs-example.png": "e7e7e7e9e9e9f4f4f4",
+  "src:content/posts/rk3588-yolov5-rknn/npu-load.png": "2225241f1f1f1f1f1f",
+  "src:content/posts/rk3588-yolov5-rknn/inputs-set.png": "c9d5e4d3dfedf5f3f1",
+  "src:content/posts/rk3588-yolov5-rknn/inputs-example.png": "2a2f2e212222222525",
+  "src:content/posts/rk3588-yolov5-rknn/init.png": "dde3eadde3eaf4f3f2",
+  "src:content/posts/rk3588-yolov5-rknn/destroy.png": "b9c9ddc4d3e7faf9f6",
+  "src:content/posts/rk3588-yolov5-rknn/conversion-settings.png": "f3eeeef6f5f5fcfaf7"
 }
