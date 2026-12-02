@@ -1,6 +1,7 @@
 ---
 title: 在 RK3588 上部署 YOLOv5：从模型转换到 ROS 相机推理
 published: 2026-12-02
+image: "./cover.webp"
 description: 记录 YOLOv5 从 PyTorch 导出 ONNX、转换 RKNN，再接入 ROS 摄像头的过程，附 C++、Python 示例和 NPU 负载记录。
 tags: [RK3588, RKNN, YOLOv5, ROS]
 category: 嵌入式开发
